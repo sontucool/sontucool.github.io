@@ -1179,5 +1179,25 @@
       renderProjects('all');
     });
   </script>
+  <!-- n8n AI Career Assistant Chat Widget -->
+<link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+<script type="module">
+  import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+
+  createChat({
+    webhookUrl: 'https://blitz-deprive-cabana.ngrok-free.dev/webhook/e6afa348-d44e-48e4-bd60-523518da1e80/chat',
+    initialMessages: [
+      'Hi! 👋 I am Shafiqul’s AI Career Assistant.',
+      'Ask me anything about his 19+ years at BRAC, his ICT4D projects, or his n8n AI automations!'
+    ],
+    i18n: {
+      en: {
+        title: 'Ask Shafiqul’s AI Agent',
+        subtitle: 'Powered by n8n • Career & Project Q&A',
+        inputPlaceholder: 'Ask about experience, skills, or projects...',
+      }
+    }
+  });
+</script>
 </body>
 </html>
